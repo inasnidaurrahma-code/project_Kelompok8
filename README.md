@@ -10,8 +10,8 @@ Dataset yang digunakan adalah **Gallstone Dataset** dari [UCI Machine Learning R
 
 Tujuan proyek adalah melakukan eksplorasi dan prapemrosesan data, membangun dua model klasifikasi, mengevaluasi hasil prediksi, serta membandingkan kinerja kedua algoritma. Algoritma yang digunakan adalah:
 
-1. **Logistic Regression** — model klasifikasi yang memperkirakan probabilitas suatu observasi termasuk ke dalam kelas tertentu.
-2. **Random Forest** — metode *ensemble learning* yang menggabungkan beberapa pohon keputusan untuk menghasilkan prediksi.
+1. **Logistic Regression** : model klasifikasi yang memperkirakan probabilitas suatu observasi termasuk ke dalam kelas tertentu.
+2. **Random Forest** : metode *ensemble learning* yang menggabungkan beberapa pohon keputusan untuk menghasilkan prediksi.
 
 Hasil evaluasi pada data uji menunjukkan bahwa kedua model memperoleh *accuracy* sebesar **76,56%**. Logistic Regression menghasilkan *precision* 75,76%, *recall* 78,12%, dan *F1-score* 76,92%. Random Forest menghasilkan *precision* 77,42%, *recall* 75,00%, dan *F1-score* 76,19%. Logistic Regression dipilih sebagai model yang lebih sesuai pada proyek ini karena memiliki *recall* dan *F1-score* lebih tinggi serta selisih kinerja data latih–uji yang lebih kecil.
 
