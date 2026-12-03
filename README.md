@@ -118,7 +118,7 @@ python -m pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 5. Pastikan URL dataset pada sel **Import Dataset** sesuai dengan lokasi CSV di GitHub dan koneksi internet tersedia.
 6. Jalankan seluruh sel secara berurutan dari bagian paling atas.
 
-> **Catatan lokasi dataset:** Kode notebook saat ini membaca CSV melalui URL Raw GitHub. Jika file `dataset-gallstone.csv` disimpan di dalam folder `Dataset/`, URL pada sel **Import Dataset** harus menunjuk ke `Dataset/dataset-gallstone.csv`. Jika file disimpan di root repository, gunakan URL yang menunjuk langsung ke `dataset-gallstone.csv` di root. Pastikan URL tersebut sesuai dengan lokasi file sebenarnya agar proses pembacaan data berhasil.
+
 
 ## Hasil Evaluasi pada Data Uji
 
