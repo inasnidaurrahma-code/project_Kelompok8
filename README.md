@@ -15,7 +15,6 @@ Tujuan proyek adalah melakukan eksplorasi dan prapemrosesan data, membangun dua 
 
 Hasil evaluasi pada data uji menunjukkan bahwa kedua model memperoleh *accuracy* sebesar **76,56%**. Logistic Regression menghasilkan *precision* 75,76%, *recall* 78,12%, dan *F1-score* 76,92%. Random Forest menghasilkan *precision* 77,42%, *recall* 75,00%, dan *F1-score* 76,19%. Logistic Regression dipilih sebagai model yang lebih sesuai pada proyek ini karena memiliki *recall* dan *F1-score* lebih tinggi serta selisih kinerja data latih–uji yang lebih kecil.
 
-> **Catatan interpretasi:** Hasil model merupakan hasil klasifikasi berdasarkan dataset yang digunakan dan bukan merupakan pengganti pemeriksaan atau diagnosis medis.
 
 ## Anggota Kelompok
 
